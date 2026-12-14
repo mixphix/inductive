@@ -1,0 +1,40 @@
+cabal-version:   3.0
+name:            inductive
+version:         0.0.0
+author:          Melanie Phoenix Brown
+copyright:       2027 Melanie Phoenix Brown
+category:        Language
+build-type:      Simple
+license-file:    LICENSE
+license:         BSD-2-Clause
+extra-doc-files: CHANGELOG.md
+synopsis:
+  
+description:
+  
+
+library
+  ghc-options:        -Wall
+  hs-source-dirs:     lib
+  default-language:   GHC2021
+  default-extensions:
+    BlockArguments
+    DataKinds
+    DerivingStrategies
+    DuplicateRecordFields
+    LambdaCase
+    MultiWayIf
+    NoImplicitPrelude
+    OverloadedRecordDot
+    PatternSynonyms
+    QualifiedDo
+    TypeFamilies
+
+  build-depends:
+    , base
+    , containers
+    , flex
+    , text
+
+  exposed-modules:
+    Language.Inductive.Term
